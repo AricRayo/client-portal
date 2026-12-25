@@ -30,7 +30,7 @@ jobs:
           DEMO_SERVICE_ROLE_KEY: ${{ secrets.DEMO_SERVICE_ROLE_KEY }}
           DEMO_PASSWORD: ${{ secrets.DEMO_PASSWORD }}
           DEMO_ADMIN_EMAIL: ${{ secrets.DEMO_ADMIN_EMAIL }}
-          DEMO_CLIENT_EMAIL: ${{ vars.DEMO_CLIENT_EMAIL }}
+          DEMO_CLIENT_EMAIL: ${{ secrets.DEMO_CLIENT_EMAIL }}
         run: npm run demo:users
 
       - name: Reset demo database rows
