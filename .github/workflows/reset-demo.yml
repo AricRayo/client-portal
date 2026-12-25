@@ -37,7 +37,7 @@ jobs:
         env:
           DEMO_SUPABASE_URL: ${{ secrets.DEMO_SUPABASE_URL }}
           DEMO_SERVICE_ROLE_KEY: ${{ secrets.DEMO_SERVICE_ROLE_KEY }}
-          DEMO_CLIENT_EMAIL: ${{ vars.DEMO_CLIENT_EMAIL }}
+          DEMO_CLIENT_EMAIL: ${{ secrets.DEMO_CLIENT_EMAIL }}
         run: |
           test -n "$DEMO_SUPABASE_URL"
           test -n "$DEMO_SERVICE_ROLE_KEY"
